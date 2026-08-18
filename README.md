@@ -8,12 +8,10 @@ A object-oriented C++ implementation of the classic card game **Crazy 8s**, supp
 
 The goal of the game is to be the first player to empty your hand.
 
-* **Basic Turns:** On your turn, play a card matching either the active card's rank or suit[cite: 1, 7]. If you cannot or choose not to play, you must draw a card from the draw pile[cite: 2, 7]. Drawing ends your turn immediately[cite: 7].
-* **Wild Eights:** Cards with rank **8** can be played on top of any rank or suit[cite: 1, 7]. Playing an 8 allows you to declare a new active suit for the next turn[cite: 2, 7].
-* **Draw Pile Replenishment:** When the draw pile runs out, the discard pile (excluding the current top card) is flipped over to form a new draw pile[cite: 2, 7].
-* **Game End:** The first player with 0 cards in hand wins[cite: 2, 6]. If the draw pile empties and cannot be replenished, the game ends in a draw[cite: 2, 6, 7].
-
----
+* **Basic Turns:** On your turn, play a card matching either the active card's rank or suit. If you cannot or choose not to play, you must draw a card from the draw pile. Drawing ends your turn immediately.
+* **Wild Eights:** Cards with rank **8** can be played on top of any rank or suit. Playing an 8 allows you to declare a new active suit for the next turn.
+* **Draw Pile Replenishment:** When the draw pile runs out, the discard pile (excluding the current top card) is flipped over to form a new draw pile.
+* **Game End:** The first player with 0 cards in hand wins. If the draw pile empties and cannot be replenished, the game ends in a draw.
 
 ## Code Architecture
 
