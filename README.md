@@ -17,16 +17,16 @@ The goal of the game is to be the first player to empty your hand.
 
 | Class / Module | Description | Key Functions |
 | :--- | :--- | :--- |
-| `Card` | Represents an individual card with input validation and usage metrics[cite: 1, 4]. | `CanBePlayed()`, `Play()`, `rank()`, `suit()`[cite: 4] |
-| `Player` | Manages player state (hand management, move validation, AI/human logic). | `PlayCard()`, `NextSuit()`, `AddToHand()`, `GetHandString()`[cite: 7] |
-| `Game` | Controls overall game orchestration, deck loading, dealing, and turn cycles[cite: 2, 5]. | `LoadDeckFromFile()`, `Deal()`, `DrawCard()`, `RunGame()`, `MostPlayedSuit()`[cite: 5] |
+| `Card` | Represents an individual card with input validation and usage metrics. | `CanBePlayed()`, `Play()`, `rank()`, `suit()` |
+| `Player` | Manages player state (hand management, move validation, AI/human logic). | `PlayCard()`, `NextSuit()`, `AddToHand()`, `GetHandString()` |
+| `Game` | Controls overall game orchestration, deck loading, dealing, and turn cycles. | `LoadDeckFromFile()`, `Deal()`, `DrawCard()`, `RunGame()`, `MostPlayedSuit()`|
 | `main.cpp` | CLI entry point handling game configuration, prompts, and output. | `SetupPlayers()`, `SetupGame()`, `LoadDeck()` |
 
 ---
 
 ## Deck File Format
 
-Decks are loaded from standard text files (`.txt`) containing one card per line[cite: 2, 5]. Each line must contain an alphanumeric **rank** and **suit** separated by whitespace[cite: 1, 2, 4]:
+Decks are loaded from standard text files (`.txt`) containing one card per line. Each line must contain an alphanumeric **rank** and **suit** separated by whitespace:
 
 ```text
 8 Hearts
